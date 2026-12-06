@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F5F2EC"/>
+  <ellipse cx="300" cy="364" rx="185" ry="24" fill="#E4DDD0"/>
+  <defs>
+    <linearGradient id="bangleGold" x1="120" y1="110" x2="480" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EED59F"/>
+      <stop offset="48%" stop-color="#C59F59"/>
+      <stop offset="100%" stop-color="#8C6A32"/>
+    </linearGradient>
+    <radialGradient id="bangleStone" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#DDE6F4"/>
+      <stop offset="65%" stop-color="#B8C4D8"/>
+      <stop offset="100%" stop-color="#7B8FAD"/>
+    </radialGradient>
+  </defs>
+  <!-- Back Bangle Shadow Ring -->
+  <ellipse cx="300" cy="215" rx="158" ry="86" stroke="#D5CAB8" stroke-width="24"/>
+  <!-- Sculpted Open Gold Cuff Bangle -->
+  <path d="M180 282C136 263 128 228 136 196C148 148 218 124 300 124C382 124 452 148 464 196C472 228 464 263 420 282" stroke="url(#bangleGold)" stroke-width="26" stroke-linecap="round"/>
+  <!-- Inner Highlight -->
+  <path d="M188 274C152 257 146 227 152 200C162 158 224 136 300 136C376 136 438 158 448 200" stroke="#F7E8C3" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+  <!-- Powder-Blue Cabochon Bezel Ends -->
+  <circle cx="184" cy="284" r="22" fill="url(#bangleGold)"/>
+  <circle cx="184" cy="284" r="15" fill="url(#bangleStone)"/>
+  <circle cx="416" cy="284" r="22" fill="url(#bangleGold)"/>
+  <circle cx="416" cy="284" r="15" fill="url(#bangleStone)"/>
+</svg>

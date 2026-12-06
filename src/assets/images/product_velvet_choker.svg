@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F5F2EC"/>
+  <ellipse cx="300" cy="365" rx="165" ry="22" fill="#E4DDD0"/>
+  <defs>
+    <linearGradient id="goldGrad1" x1="150" y1="70" x2="450" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C88B"/>
+      <stop offset="50%" stop-color="#C59F59"/>
+      <stop offset="100%" stop-color="#9A7638"/>
+    </linearGradient>
+    <radialGradient id="pearlGrad1" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F6F1E9"/>
+      <stop offset="100%" stop-color="#DDD2C2"/>
+    </radialGradient>
+  </defs>
+  <!-- Velvet Choker Ribbon -->
+  <path d="M135 155C180 245 420 245 465 155" stroke="#1D2432" stroke-width="18" stroke-linecap="round"/>
+  <path d="M135 155C180 245 420 245 465 155" stroke="#2D374B" stroke-width="8" stroke-linecap="round"/>
+  <!-- Gold Clasp Ends -->
+  <rect x="122" y="143" width="22" height="22" rx="6" transform="rotate(24 122 143)" fill="url(#goldGrad1)"/>
+  <rect x="458" y="152" width="22" height="22" rx="6" transform="rotate(-24 458 152)" fill="url(#goldGrad1)"/>
+  <!-- Gold Center Bail & Chain Drop -->
+  <circle cx="300" cy="224" r="10" stroke="url(#goldGrad1)" stroke-width="5" fill="#FAF8F5"/>
+  <line x1="300" y1="234" x2="300" y2="275" stroke="url(#goldGrad1)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="300" cy="260" r="6" fill="url(#goldGrad1)"/>
+  <!-- Framed Baroque Pearl Pendant -->
+  <circle cx="300" cy="306" r="32" fill="url(#goldGrad1)"/>
+  <circle cx="300" cy="306" r="24" fill="url(#pearlGrad1)"/>
+  <ellipse cx="292" cy="296" rx="7" ry="4" transform="rotate(-28 292 296)" fill="#FFFFFF" opacity="0.85"/>
+  <!-- Side Tiny Gold Beads -->
+  <circle cx="242" cy="214" r="5" fill="url(#goldGrad1)"/>
+  <circle cx="358" cy="214" r="5" fill="url(#goldGrad1)"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F5F2EC"/>
+  <ellipse cx="300" cy="376" rx="185" ry="20" fill="#E4DDD0"/>
+  <!-- Herma Boutique Gift Box & Silk Twilly Scarf -->
+  <rect x="160" y="170" width="280" height="175" rx="18" fill="#B8C4D8"/>
+  <rect x="150" y="150" width="300" height="48" rx="12" fill="#C8D3E4"/>
+  <!-- Gold Frame Trim on Box -->
+  <rect x="172" y="212" width="256" height="120" rx="12" stroke="#C5A059" stroke-width="2.5"/>
+  <!-- Vertical Champagne Silk Ribbon -->
+  <rect x="282" y="150" width="36" height="195" fill="#E5C88B"/>
+  <!-- Silk Bow Loops -->
+  <path d="M300 150C265 108 215 118 228 148C236 164 275 156 300 150Z" fill="#E5C88B" stroke="#C59F59" stroke-width="2"/>
+  <path d="M300 150C335 108 385 118 372 148C364 164 325 156 300 150Z" fill="#E5C88B" stroke="#C59F59" stroke-width="2"/>
+  <circle cx="300" cy="150" r="14" fill="#C59F59"/>
+  <!-- Ribbon Tails -->
+  <path d="M292 160L256 210L278 214L300 165Z" fill="#D9B672"/>
+  <path d="M308 160L344 210L322 214L300 165Z" fill="#D9B672"/>
+  <!-- Subtle Botanical Emblem Inside Box Frame -->
+  <rect x="242" y="248" width="116" height="44" rx="8" fill="#FAF8F5"/>
+  <text x="300" y="276" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" letter-spacing="4" fill="#8C6A32">HERMA</text>
+</svg>

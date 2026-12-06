@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F5F2EC"/>
+  <ellipse cx="300" cy="368" rx="140" ry="20" fill="#E4DDD0"/>
+  <defs>
+    <linearGradient id="ringGold" x1="190" y1="100" x2="410" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EED6A0"/>
+      <stop offset="50%" stop-color="#C6A05A"/>
+      <stop offset="100%" stop-color="#926F32"/>
+    </linearGradient>
+    <linearGradient id="nacreFace" x1="255" y1="120" x2="345" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#DCE4F0"/>
+      <stop offset="100%" stop-color="#F6EFE2"/>
+    </linearGradient>
+  </defs>
+  <!-- Ring Band -->
+  <ellipse cx="300" cy="252" rx="92" ry="88" stroke="url(#ringGold)" stroke-width="26"/>
+  <ellipse cx="300" cy="252" rx="79" ry="75" stroke="#FAF8F5" stroke-width="3" opacity="0.5"/>
+  <!-- Signet Crown Bezel -->
+  <rect x="242" y="114" width="116" height="84" rx="28" fill="url(#ringGold)"/>
+  <rect x="252" y="123" width="96" height="66" rx="22" fill="url(#nacreFace)"/>
+  <!-- Subtle Botanical Engraving Line -->
+  <path d="M275 156C290 144 310 144 325 156" stroke="#C5A059" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="300" cy="146" r="4" fill="#C5A059"/>
+  <circle cx="282" cy="154" r="3" fill="#C5A059"/>
+  <circle cx="318" cy="154" r="3" fill="#C5A059"/>
+</svg>
